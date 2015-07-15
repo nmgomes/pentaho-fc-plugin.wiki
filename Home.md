@@ -11,11 +11,11 @@
 <img src='http://imageshack.us/a/img259/5381/fusionanalyzer.jpg' alt='dashboard 1' width='250px' />
 
 
-Check the downloads release notes [ReleaseArtifacts](ReleaseArtifacts.md).
+Check the downloads release notes [ReleaseArtifacts](https://github.com/xpandit/pentaho-fc-plugin/wiki/ReleaseArtifacts).
 
 
 # Quick Start #
-[Download](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) latest release and look at the installation instructions on [Manual](Manual.md).
+[Download](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) latest release and look at the installation instructions on [Manual](https://github.com/xpandit/pentaho-fc-plugin/wiki/Manual).
 
 # Introduction #
 [Xpand IT](http://xpand-it.com/) implemented a [Pentaho](http://sourceforge.net/projects/pentaho/) platform plugin that allows rendering [FusionCharts](http://www.fusioncharts.com/). This plugin enables using FusionCharts as an alternative to the other charting libraries that are currently provided with the platform.

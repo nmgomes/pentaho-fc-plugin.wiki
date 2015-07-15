@@ -1,6 +1,6 @@
-## Integrate Fusioncharts(above than version 3.0) with CDE ##
+## Integrate Fusioncharts (above than version 3.0) with CDE ##
 
-  1. Install the plugin [DeveloperGuide](DeveloperGuide.md)
+  1. Install the plugin [DeveloperGuide](DeveloperGuide)
   1. Update file system/pentaho-cdf-dd/resources/styles/Clean.html
 ```
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
@@ -19,7 +19,7 @@
 
 ## Integrate Fusioncharts(above than version 2.0) with CDE ##
 
-  1. Install the plugin [DeveloperGuide](DeveloperGuide.md)
+  1. Install the plugin [DeveloperGuide](DeveloperGuide)
   1. Unzip the content of fusion\_pentaho-CDE-XXXX.zip to system/pentaho-cdf-dd
   1. Update file system/pentaho-cdf-dd/resources/styles/Clean.html
 ```
@@ -39,7 +39,7 @@
 
 ## Integrate Fusioncharts(V1.0 and V2.0)with CDE ##
 
-  1. Install the plugin [DeveloperGuide](DeveloperGuide.md)
+  1. Install the plugin [DeveloperGuide](DeveloperGuide)
   1. Run: ant install-cdf-dd-res
   1. Restart Pentaho
   1. Create a new dashboard using CDE.

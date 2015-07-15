@@ -1,15 +1,15 @@
 - [Main](Main)
 - [User's Manual](Manual)
-	- [Supported Charts](Supported Charts)
+	- [Supported Charts](SupportedCharts)
 	- [Supported Parameters](SupportedParameters)
 	- [CDF FusionChartComponent](CDFComponent)
 	- [iPhone & iPad support (HTML5)](MobileSupport)
-	- [Dashboard Designer EE Integration] 
+	- [Dashboard Designer EE Integration](IntegrationDDEE) 
 	- [CDE Integration](IntegrationCDE)
 	- [Analyzer Integration](IntegrationAnalyzer)
 	- [Realtime Charts](RealtimeCharts)
 - [Technical Documentation](TechnicalDocumentation)
 	- [Developer's Guide](DeveloperGuide)
 	- [Workflow](Workflow)
-	- [Architecture] 
+	- [Architecture](Architecture)
 - [Release Artifacts](ReleaseArtifacts)

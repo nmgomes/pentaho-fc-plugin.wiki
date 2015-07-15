@@ -11,7 +11,7 @@ This page describes the usage of the real time functionality of the fusion chart
 
 # Usage #
 
-  * Declare the component like any other fusion chart (refer to [CDF FusionChartComponent](CDFComponent.md))
+  * Declare the component like any other fusion chart (refer to [CDF FusionChartComponent](CDFComponent))
   * Make use of the fusion charts parameter "refreshInterval" (in seconds) to make the chart autorefresh
 
 ```

@@ -98,14 +98,14 @@ Only possible until version 2.1 of the plugin.
 
 ## Standalone Chart ##
 
-When defining a standalone chart you must create a .xFusion file where the parameters can be configured. You can find some examples in the following path _bi-developers/fusion-samples/Fusion Charts Free_. For more information check [StandAloneCharts](StandAloneCharts.md).
+When defining a standalone chart you must create a .xFusion file where the parameters can be configured. You can find some examples in the following path _bi-developers/fusion-samples/Fusion Charts Free_. For more information check [StandAloneCharts](StandAloneCharts).
 
 | If the licensed version is being used don't forget to set the _free_ parameter to "false". |
 |:-------------------------------------------------------------------------------------------|
 
 ## Building CDF Dashboards ##
 
-The plugin can easily be used on a CDF dashboard. To allow a seamless integration with, the plugin ships with a new CDF component called FusionChartComponent. This component works the exact same way as the existing chart components. The component can be found on the samples directory: _fusion-samples/Dashboards/FCPluginCDFComponent.js_. A sample dashboard can be found at the samples directory _bi-developers/fusion-samples/Dashboards_. For more information go to [FusionChartComponent here](CDFComponent.md).
+The plugin can easily be used on a CDF dashboard. To allow a seamless integration with, the plugin ships with a new CDF component called FusionChartComponent. This component works the exact same way as the existing chart components. The component can be found on the samples directory: _fusion-samples/Dashboards/FCPluginCDFComponent.js_. A sample dashboard can be found at the samples directory _bi-developers/fusion-samples/Dashboards_. For more information go to [FusionChartComponent here](CDFComponent).
 
 
 ## Enterprise Dashboards ##
@@ -117,7 +117,7 @@ Navigate to the bi-developers/fusion-samples/Fusion Charts Free directory in the
 Drag and drop the chart samples into the dashboard.
 
 ## Pentaho Analysis Visualizations ##
-The plugin can be used to extend visualization types on Analyzer. For more information check this [page](IntegrationAnalyzer.md)
+The plugin can be used to extend visualization types on Analyzer. For more information check this [page](IntegrationAnalyzer)
 
 
 # Additional Information #
