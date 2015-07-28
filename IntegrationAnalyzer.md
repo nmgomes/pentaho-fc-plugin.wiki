@@ -7,7 +7,7 @@ Since version 4.5 of Pentaho Business Analytics it is possible to add external c
 
 ## What you get! ##
 
-Any user without any technical knowledge can simply drag and drop dimensions and measures creating and analysis and then switch to chart mode and visualize it on FusionCharts.
+Any user without any technical knowledge can simply drag and drop dimensions and measures creating an analysis and then switch to chart mode and visualize it on FusionCharts.
 
 ## How to use it ##
 
@@ -23,7 +23,7 @@ For a list of supported charts check on the page [SupportedCharts](SupportedChar
 ## Settings ##
 
 ### Change Look & Feel ###
-It is possible to change chart settings the same way as if you were using it on CDF, for more information about available settings check [SupportedParameters](SupportedParameters.md).How to:
+It is possible to change chart settings the same way as if you were using it on CDF, for more information about available settings check [SupportedParameters](SupportedParameters.md). How to:
   1. Open file _\fusion\_plugin\js\vizapi\chart\_settings.js_
   1. Edit the returned properties on 2 levels:
     1. Overall, applies to every chart and are set by changing the function _getOverallSettings()_
