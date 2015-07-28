@@ -2,7 +2,6 @@
 
 | Release | Date | Description | Files | Release Notes |
 |:--------|:-----|:------------|:------|:--------------|
-
 | 3.0.8| 21/07/2014 | Pentaho 5.3+ compatibility | [![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | [Issue 144](https://github.com/xpandit/pentaho-fc-plugin/issues/144) - Plugin doesn't work on Pentaho 5.3+ <br /> |
 | 3.0.6| 11/09/2014 | Resolved Issues | [![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | [Issue 138](https://github.com/xpandit/pentaho-fc-plugin/issues/138) - Change CPF integration to use most recent APIs <br /> [Issue 139](https://github.com/xpandit/pentaho-fc-plugin/issues/139) - Analyzer Bar Chart Settings <br /> |
 | 3.0.5| 27/05/2014 | Plugin License and compatibility with Pentaho 5 | [![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | [Issue 118](https://github.com/xpandit/pentaho-fc-plugin/issues/118) - Upgrade plugin to be compatible with Pentaho 5 <br />  [Issue 129](https://github.com/xpandit/pentaho-fc-plugin/issues/129) - Check Plugin License <br /> |
