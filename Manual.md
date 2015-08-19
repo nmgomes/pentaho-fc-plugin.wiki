@@ -70,6 +70,9 @@
     1. If you are installing a package you'll need to do these steps for every file provided (charts, widgets, maps, ...)
   1. Look for the directory where the _`*`.js_ files are
   1. Copy the directory contents to the plugin directory _fusioncharts/JSClass_
+  1. Remove FusionCharts.js and rename fusioncharts.js to FusionCharts.js
+  1. Modify the file _fusionCharts.properties_ to set _free=false_ and _isHTML5_=true
+  1. Restart the server
 
 ## CDE Components ##
   1. Follow the instructions on the [CDE integration page](IntegrationCDE)
