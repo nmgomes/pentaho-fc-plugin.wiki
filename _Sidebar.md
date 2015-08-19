@@ -3,7 +3,6 @@
 	- [Supported Charts](SupportedCharts)
 	- [Supported Parameters](SupportedParameters)
 	- [CDF FusionChartComponent](CDFComponent)
-	- [iPhone & iPad support (HTML5)](MobileSupport)
 	- [Dashboard Designer EE Integration](IntegrationDDEE) 
 	- [CDE Integration](IntegrationCDE)
 	- [Analyzer Integration](IntegrationAnalyzer)
