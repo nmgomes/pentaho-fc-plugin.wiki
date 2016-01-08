@@ -11,20 +11,20 @@
     - **Pentaho 5.0**
       - Change the file _system/importExport.xml_ to allow xFusion files. This requires adding the xfusion entry in 3 places:
         ```
-        <util:map id="convertersMap"> 
-            ... 
-          <entry key="xfusion" value-ref="streamConverter"/> 
-          <entry key="wcdf" value-ref="streamConverter"/> 
+        <util:map id="convertersMap">
+            ...
+          <entry key="xfusion" value-ref="streamConverter"/>
+          <entry key="wcdf" value-ref="streamConverter"/>
           <entry key="cdfde" value-ref="streamConverter"/>     
         </util:map>
 
-        <bean id="NameBaseMimeResolver" class="org.pentaho.platform.plugin.services.importer.NameBaseMimeResolver"> 
+        <bean id="NameBaseMimeResolver" class="org.pentaho.platform.plugin.services.importer.NameBaseMimeResolver">
            <constructor-arg>
-              <map> 
+              <map>
                   ...
-                <entry key="xfusion" value="text/plain"/> 
-                <entry key="wcdf" value="text/plain"/> 
-                <entry key="cdfde" value="text/plain"/> 
+                <entry key="xfusion" value="text/plain"/>
+                <entry key="wcdf" value="text/plain"/>
+                <entry key="cdfde" value="text/plain"/>
               </map>
            </constructor-arg>
         </bean>
@@ -33,7 +33,7 @@
             ...
           <value>.xfusion</value>    
           <value>.wcdf</value>
-          <value>.cdfde</value> 
+          <value>.cdfde</value>
         </util:list>
         ```
     - **Pentaho 5.1+**
@@ -73,6 +73,10 @@
   1. Remove FusionCharts.js and rename fusioncharts.js to FusionCharts.js
   1. Modify the file _fusionCharts.properties_ to set _free=false_ and _isHTML5_=true
   1. Restart the server
+
+  **OR**
+
+  Use the FusionCharts XT installation to install the zip (Available in Tools -> FusionCharts Manager)
 
 ## CDE Components ##
   1. Follow the instructions on the [CDE integration page](IntegrationCDE)

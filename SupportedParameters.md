@@ -58,3 +58,58 @@ This list contains special parameters and the main regular parameters.
 | Realtime Datastamp Column  | datastampColumn | string  | no  | -  |Defines which dataset column will be used to forward incremental update values back to CDA &nbsp;  | datastampColumn=lastMaxId |  |
 |Prevent Cross-site scripting (XSS) | preventXSS| boolean | no  | false  | If set to true a regex is applied preventing the user from sending javascript code. If chart links and other javascript are met to be used they must be defined on server side parameters either through global settings or the xfusion file. Besides that chart properties are limited to characters and digits or single characters.  | preventXSS=true| true / false|
 |Regex that verifies XSS scripting | xssRegex| string | no  | false  | This regex is applied to all input parameters that come from the request, if any of them does not match an exception is thrown and the execution stops. The regex is only used if preventXSS is set to true.  If no regex is defined a default is applied. | xssRegex=[\\w;]**|[\\w,]**|[\\w\\&\\[\\]\\.]_|[\\w**]**|[\\w\\-]**|[\\w/]**_|  |
+
+# XDashFusionChartComponentAsync #
+
+## List of parameters ##
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Data Access ID  | dataAccessId | int()  | yes  | -  | define witch data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
+| CDA File Path  | path  | String | yes | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
+| Width | width | int  | yes  | - | chart width | width=200 | -  |
+| Height  | height  | int  | yes  | - | chart height | height=200 | -  |
+| Chart Type | chartType | string  | yes  | -  | chart type  | chartType: "DragNode" | see supported charts  |
+| Chart Properties | charttProperties | Object | yes  | -  | List of parameters to the applies to the chart | chartProperties: {palette: "2",xaxisminvalue: "0",xaxismaxvalue: "100",...}| see all parameters available for fusion charts under the category `chart`  |
+| Data Set Properties | dataSetProperties | Object | yes  | -  | List of parameters to the applies to the nodes | dataSetProperties : { plotborderalpha : "1", allowdrag: "1",...}| see all parameters available for fusion charts under the category `data`  |
+| Connectors Properties | connectorsProperties | Object | yes  | -  | List of parameters to the applies to the connectors |connectorsProperties : {stdthickness: "5",...}| see all parameters available for fusion charts under the category `connectors`  |
+| Trendlines Properties | trendlinesProperties | Object | no  | -  | cda parameters to extract trendlines or list of trendlines |trendlinesProperties:{path:"/path/DragNodeChart.cda",dataAccessId: "2",vertical:"1",...}| -  |
+| Labels Properties | labelsProperties | Object | no  | -  | cda parameters to extract labels or list of labels |labelsProperties:{path:"/path/DragNodeChart.cda",dataAccessId: "3",...}| -  |
+
+## List of Data Set parameters ##
+The parameters used in the `dataSetProperties` will be applied to all nodes if you want to apply the parameter to a specific node use the following parameters.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Node Call back | nodeCallback | function()  | no  | -  | list of parameters to apply on a specific node  | nodeCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
+
+## List of Connectors parameters ##
+The parameters used in the `connectorsProperties` will be applied to all connectors if you want to apply the parameter to a specific connector use the following parameters.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Connector Call back | connectorCallback | function()  | no  | -  | list of parameters to apply on a specific connector  | connectorCallback: function (data){data.arrowatstart = "0";data.arrowatend = "0";} | -  |
+
+## List of Trendlines parameters ##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Draw Vertical trendlines | vertical | int  | no  | -  | Draw vertical or horizontal trendlines | vertical: "1" | 0 (horizontal), 1 (vertical) |
+| Vertical Trendlines | vtrendlines | Array  | no  | -  | Draw the vertical trendlines specified in the array | vtrendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
+| Horizontal Trendlines | trendlines | Array  | no  | -  | Draw the horizontal trendlines specified in the array | trendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
+
+If you use trendlines, parameters can't be applies to all trendlines. If you want to apply parameters to trendlines use the following parameters.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Line Call back | lineCallback | function()  | no  | -  | list of parameters to apply on a specific trendline  | lineCallback: function(data){if(data.endvalue=="30"){data.color = "FF0000"; data.displayvalue = "External Network"};data.alpha = "5";data.istrendzone = "1";} | -  |
+
+## List of Labels parameters ##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Labels | labels | Object | no  | -  | Draw the labels specified in the Object | labels: {label: [{	text: "External Network",x: "12",y: "99",color: "000000",fontsize: "18"},...]}| - |
+
+If you use labels, parameters can't be applies to all labels. If you want to apply parameters to labels use the following parameters.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Label Call back | labelCallback | function()  | no  | -  | list of parameters to apply on a specific label | labelCallback: function (data){labelCallback: function(data){data.color = "000000";data.fontsize = "18";} | -  |

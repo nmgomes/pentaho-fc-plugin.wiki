@@ -3,7 +3,9 @@ This page contains the list of supported charts. However the plugin is built on 
 
 The following charts and widgets are supported when using the Licensed FusionCharts version. For more information about licensing check the [main](Main.md) page.
 
-## Charts ##
+## XDashFusionChartComponent ##
+
+### Charts ###
 
   * Column2D
   * Column3D
@@ -33,7 +35,7 @@ The following charts and widgets are supported when using the Licensed FusionCha
   * ZoomLine
 
 
-## Widgets ##
+### Widgets ###
 
   * Angular Gauge (Analyzer)
   * VBullet (Analyzer)
@@ -48,6 +50,13 @@ The following charts and widgets are supported when using the Licensed FusionCha
   * RealTimeColumn
   * RealTimeLineDY (Dual Y)
 
-## Maps ##
+### Maps ###
 
 All maps are supported
+
+## XDashFusionChartComponentAsync ##
+
+### Power Charts ###
+
+  * Drag Node
+  (if you have a chart with the same structure of the Drag Node it may already be supported)
