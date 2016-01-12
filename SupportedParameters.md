@@ -24,6 +24,9 @@ If you are using the **XDashFusionChartComponentAsync component** (see the list 
   * connectorsProperties
   * trendlinesProperties
   * labelsProperties
+
+Each of these sections maps directly with the corresponding attributes section on the FusionCharts library. To check all available properties for each chart type go to [Fusion Charts Properties Documentation](http://www.fusioncharts.com/dev/chart-attributes.html?chart=dragnode)
+
 For more details on how to use check the section XDashFusionChartComponentAsync below.
 
 # List of parameters #
