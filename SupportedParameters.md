@@ -18,13 +18,13 @@ Unknown end tag for &lt;/chart&gt;
 ```
 For more regular parameters check the FusionCharts documentation.
 
-If you are using the **asynchronous component** (see the list of supported charts on each component) the parameter usage becomes even more flexible. We still have special parameters that are interpreted by the FusionCharts component for Pentaho but regular parameters can be used beyond the chart properties. In order to do so we have created an object to store each type of parameter, whatever you place in here it is directly sent to the chart and thus you can leverage all FusionCharts functionality. The available configuration objects are:
+If you are using the **XDashFusionChartComponentAsync component** (see the list of supported charts on each component) the parameter usage becomes even more flexible. We still have special parameters that are interpreted by the FusionCharts component for Pentaho but regular parameters can be used beyond the chart properties. In order to do so we have created an object to store each type of parameter, whatever you place in here it is directly sent to the chart and thus you can leverage all FusionCharts functionality. The available configuration objects are:
   * chartProperties
   * dataSetProperties
   * connectorsProperties
   * trendlinesProperties
   * labelsProperties
-
+For more details on how to use check the section XDashFusionChartComponentAsync below.
 
 # List of parameters #
 
