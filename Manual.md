@@ -78,9 +78,6 @@
 
   Use the FusionCharts XT installation to install the zip (Available in Tools -> FusionCharts Manager)
 
-## CDE Dashboards ##
-  1. Follow the instructions on the [CDE integration page](IntegrationCDE)
-
 ## Samples ##
 
 To install the samples on the Pentaho User Console all you need to do is:
@@ -114,6 +111,9 @@ When defining a standalone chart you must create a .xFusion file where the param
 ## CDF Dashboards ##
 
 The plugin can easily be used on a CDF dashboard. To allow a seamless integration with, the plugin ships with 2 CDF components. These components works the exact same way as the existing chart components. The components can be found on the samples directory: _fusion-samples/Dashboards/FCPluginCDFComponent.js_. A sample dashboard can be found at the samples directory _bi-developers/fusion-samples/Dashboards_. For more information go to [FusionChartComponent here](CDFComponent).
+
+## CDE Dashboards ##
+To use the plugin on CDE follow the instructions on the [CDE integration page](IntegrationCDE)
 
 ## Enterprise Dashboards ##
 
