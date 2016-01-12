@@ -41,9 +41,9 @@ var MetaLayerFusionCharts={
 
 ## How to use ##
 
-To use the Async Component you have to create a CDF component with the type: "XDashFusionChartComponentAsync". You need to bear in mind that the list of supported charts is separate so please check the page [https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedCharts](SupportedCharts) on the correct section. 
+To use the Async Component you have to create a CDF component with the type: "XDashFusionChartComponentAsync". You need to bear in mind that the list of supported charts is separate so please check the page [SupportedCharts](https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedCharts) on the correct section. 
 
-In terms of parameters this component no longer supports the .xfusion files but instead allows you to leverage all FusionCharts functionality including themes. For more information on how to use the configuration check the correct section on [https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedParameters](SupportedParameters)
+In terms of parameters this component no longer supports the .xfusion files but instead allows you to leverage all FusionCharts functionality including themes. For more information on how to use the configuration check the correct section on [SupportedParameters](https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedParameters)
 
 ### Example ###
 ```javascript
