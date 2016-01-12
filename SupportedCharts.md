@@ -59,4 +59,4 @@ All maps are supported
 ### Power Charts ###
 
   * Drag Node
-  (if you have a chart with the same structure of the Drag Node it may already be supported)
+
