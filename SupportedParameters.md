@@ -18,6 +18,13 @@ Unknown end tag for &lt;/chart&gt;
 ```
 For more regular parameters check the FusionCharts documentation.
 
+If you are using the asynchronous component (see the list of supported charts on each component) the parameter usage becomes even more flexible. We still have special parameters that are interpreted by the FusionCharts component for Pentaho but regular parameters can be used beyond the chart properties. In order to do so we have created an object to store each type of parameter, whatever you place in here it is directly sent to the chart and thus you can leverage all FusionCharts functionality. The available configuration objects are:
+  * chartProperties
+  * dataSetProperties
+  * connectorsProperties
+  * trendlinesProperties
+  * labelsProperties
+
 
 # List of parameters #
 
@@ -70,9 +77,9 @@ This list contains special parameters and the main regular parameters.
 | Width | width | int  | yes  | - | chart width | width=200 | -  |
 | Height  | height  | int  | yes  | - | chart height | height=200 | -  |
 | Chart Type | chartType | string  | yes  | -  | chart type  | chartType: "DragNode" | see supported charts  |
-| Chart Properties | charttProperties | Object | yes  | -  | List of parameters to the applies to the chart | chartProperties: {palette: "2",xaxisminvalue: "0",xaxismaxvalue: "100",...}| see all parameters available for fusion charts under the category `chart`  |
-| Data Set Properties | dataSetProperties | Object | yes  | -  | List of parameters to the applies to the nodes | dataSetProperties : { plotborderalpha : "1", allowdrag: "1",...}| see all parameters available for fusion charts under the category `data`  |
-| Connectors Properties | connectorsProperties | Object | yes  | -  | List of parameters to the applies to the connectors |connectorsProperties : {stdthickness: "5",...}| see all parameters available for fusion charts under the category `connectors`  |
+| Chart Properties | chartProperties | Object | yes  | -  | List of parameters to the applies to the chart | chartProperties: {palette: "2",xaxisminvalue: "0",xaxismaxvalue: "100",...}| see all parameters available for FusionCharts under the category `chart`  |
+| Data Set Properties | dataSetProperties | Object | yes  | -  | List of parameters to the applies to the nodes | dataSetProperties : { plotborderalpha : "1", allowdrag: "1",...}| see all parameters available for FusionCharts under the category `data`  |
+| Connectors Properties | connectorsProperties | Object | yes  | -  | List of parameters to the applies to the connectors |connectorsProperties : {stdthickness: "5",...}| see all parameters available for FusionCharts under the category `connectors`  |
 | Trendlines Properties | trendlinesProperties | Object | no  | -  | cda parameters to extract trendlines or list of trendlines |trendlinesProperties:{path:"/path/DragNodeChart.cda",dataAccessId: "2",vertical:"1",...}| -  |
 | Labels Properties | labelsProperties | Object | no  | -  | cda parameters to extract labels or list of labels |labelsProperties:{path:"/path/DragNodeChart.cda",dataAccessId: "3",...}| -  |
 
