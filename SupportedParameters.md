@@ -29,7 +29,9 @@ Each of these sections maps directly with the corresponding attributes section o
 
 For more details on how to use check the section XDashFusionChartComponentAsync below.
 
-# List of parameters #
+# XDashFusionChartComponent #
+
+## List of parameters ##
 
 This list contains special parameters and the main regular parameters.
 
