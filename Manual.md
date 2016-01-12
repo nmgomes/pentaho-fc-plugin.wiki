@@ -78,7 +78,7 @@
 
   Use the FusionCharts XT installation to install the zip (Available in Tools -> FusionCharts Manager)
 
-## CDE Components ##
+## CDE Dashboards ##
   1. Follow the instructions on the [CDE integration page](IntegrationCDE)
 
 ## Samples ##
@@ -111,10 +111,9 @@ When defining a standalone chart you must create a .xFusion file where the param
 | If the licensed version is being used don't forget to set the _free_ parameter to "false". |
 |:-------------------------------------------------------------------------------------------|
 
-## Building CDF Dashboards ##
+## CDF Dashboards ##
 
-The plugin can easily be used on a CDF dashboard. To allow a seamless integration with, the plugin ships with a new CDF component called FusionChartComponent. This component works the exact same way as the existing chart components. The component can be found on the samples directory: _fusion-samples/Dashboards/FCPluginCDFComponent.js_. A sample dashboard can be found at the samples directory _bi-developers/fusion-samples/Dashboards_. For more information go to [FusionChartComponent here](CDFComponent).
-
+The plugin can easily be used on a CDF dashboard. To allow a seamless integration with, the plugin ships with 2 CDF components. These components works the exact same way as the existing chart components. The components can be found on the samples directory: _fusion-samples/Dashboards/FCPluginCDFComponent.js_. A sample dashboard can be found at the samples directory _bi-developers/fusion-samples/Dashboards_. For more information go to [FusionChartComponent here](CDFComponent).
 
 ## Enterprise Dashboards ##
 
